@@ -1,0 +1,10 @@
+node_modules/
+lib/
+coverage/
+.vitest/
+*.tgz
+.local/
+*.local.md
+
+# 本專案專用的本地 DSH 測試環境（整個目錄不進版控）
+/DSH_TEST/
